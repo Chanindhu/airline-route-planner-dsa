@@ -1,0 +1,22 @@
+origin , destination , distance(km)
+
+Colombo (CMB), Sydney (SYD), 8568 
+Colombo (CMB), Melbourne (MEL), 8510 
+Colombo (CMB), Dubai (DXB), 3286 
+Colombo (CMB), Singapore (SIN), 2797 
+Colombo (CMB), London Heathrow (LHR), 8702 
+Colombo (CMB), Mumbai (BOM), 1511 
+Sydney (SYD), Los Angeles (LAX), 12052 
+Sydney (SYD), Singapore (SIN), 6272 
+Sydney (SYD), Auckland (AKL), 2157 
+Sydney (SYD), Hong Kong (HKG), 7378 
+Sydney (SYD), London Heathrow (LHR), 17017 
+Melbourne (MEL), Los Angeles (LAX), 12764 
+Melbourne (MEL), Singapore (SIN), 6052 
+Melbourne (MEL), Auckland (AKL), 2644 
+Melbourne (MEL), Hong Kong (HKG), 7442 
+Melbourne (MEL), London Heathrow (LHR), 16897 
+Sydney (SYD), Tokyo Narita (NRT), 7827 
+Melbourne (MEL), Tokyo Narita (NRT), 8259 
+Colombo (CMB), Kuala Lumpur (KUL), 2491 
+Sydney (SYD), Bangkok (BKK), 7530 
