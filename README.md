@@ -8,6 +8,12 @@ This project models an airline network as a directed graph where airports are ve
 
 The project was originally developed as an academic Data Structures and Algorithms assignment and later cleaned, documented, and prepared for portfolio presentation.
 
+## Reviewer Quick Scan
+
+- **What it demonstrates:** custom data structures, graph traversal, BFS route discovery, hash-table lookup, linear probing, and heap-sort based ranking.
+- **Best files to inspect first:** [`src/DSAGraph.java`](src/DSAGraph.java), [`src/DSAHashTable.java`](src/DSAHashTable.java), [`src/HeapSort.java`](src/HeapSort.java), and [`src/TestData.java`](src/TestData.java).
+- **How to verify it:** compile the Java files, run the menu app, and choose the built-in test case runner.
+
 ## Features
 
 - Interactive command-line menu
@@ -34,25 +40,37 @@ The project was originally developed as an academic Data Structures and Algorith
 | Route sorting | Heap sort |
 | List storage | Custom doubly linked list |
 
+## Proof and Review Evidence
+
+| Evidence | Where to inspect it | What it proves |
+|---|---|---|
+| Graph implementation | [`src/DSAGraph.java`](src/DSAGraph.java) | Airports and routes are modeled with a custom adjacency-list graph. |
+| Route management | [`src/AirlineManager.java`](src/AirlineManager.java) | Airport creation, route discovery, lookup, sorting, and deletion are coordinated in one service layer. |
+| Hash table | [`src/DSAHashTable.java`](src/DSAHashTable.java) and [`src/DSAHashEntry.java`](src/DSAHashEntry.java) | Lookup is implemented with a custom hash table and linear probing. |
+| Queue/list structures | [`src/DSqQueue.java`](src/DSqQueue.java) and [`src/DSALinkedList.java`](src/DSALinkedList.java) | BFS support structures are implemented directly rather than relying on collections only. |
+| Heap sort | [`src/HeapSort.java`](src/HeapSort.java) | Route ranking has a dedicated sorting implementation. |
+| Built-in test data | [`src/TestData.java`](src/TestData.java) | The menu includes predefined scenarios for quick review. |
+| Sample route data | [`data/airport-routes.csv`](data/airport-routes.csv) | Example airport and route information is stored with the repo. |
+
 ## Project Structure
 
 ```text
 airline-route-planner-dsa/
-├── src/
-│   ├── AirlineManagementSystem.java
-│   ├── AirlineManager.java
-│   ├── DSAGraph.java
-│   ├── DSAHashEntry.java
-│   ├── DSAHashTable.java
-│   ├── DSALinkedList.java
-│   ├── DSqQueue.java
-│   ├── HeapSort.java
-│   ├── RouteNode.java
-│   └── TestData.java
-├── data/
-│   └── airport-routes.csv
-├── .gitignore
-└── README.md
+‚îú‚îÄ‚îÄ src/
+‚îÇ   ‚îú‚îÄ‚îÄ AirlineManagementSystem.java
+‚îÇ   ‚îú‚îÄ‚îÄ AirlineManager.java
+‚îÇ   ‚îú‚îÄ‚îÄ DSAGraph.java
+‚îÇ   ‚îú‚îÄ‚îÄ DSAHashEntry.java
+‚îÇ   ‚îú‚îÄ‚îÄ DSAHashTable.java
+‚îÇ   ‚îú‚îÄ‚îÄ DSALinkedList.java
+‚îÇ   ‚îú‚îÄ‚îÄ DSqQueue.java
+‚îÇ   ‚îú‚îÄ‚îÄ HeapSort.java
+‚îÇ   ‚îú‚îÄ‚îÄ RouteNode.java
+‚îÇ   ‚îî‚îÄ‚îÄ TestData.java
+‚îú‚îÄ‚îÄ data/
+‚îÇ   ‚îî‚îÄ‚îÄ airport-routes.csv
+‚îú‚îÄ‚îÄ .gitignore
+‚îî‚îÄ‚îÄ README.md
 ```
 
 ## Getting Started
@@ -74,7 +92,7 @@ javac -version
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/airline-route-planner-dsa.git
+git clone https://github.com/Chanindhu/airline-route-planner-dsa.git
 cd airline-route-planner-dsa
 ```
 
