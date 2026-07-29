@@ -56,21 +56,21 @@ The project was originally developed as an academic Data Structures and Algorith
 
 ```text
 airline-route-planner-dsa/
-‚îú‚îÄ‚îÄ src/
-‚îÇ   ‚îú‚îÄ‚îÄ AirlineManagementSystem.java
-‚îÇ   ‚îú‚îÄ‚îÄ AirlineManager.java
-‚îÇ   ‚îú‚îÄ‚îÄ DSAGraph.java
-‚îÇ   ‚îú‚îÄ‚îÄ DSAHashEntry.java
-‚îÇ   ‚îú‚îÄ‚îÄ DSAHashTable.java
-‚îÇ   ‚îú‚îÄ‚îÄ DSALinkedList.java
-‚îÇ   ‚îú‚îÄ‚îÄ DSqQueue.java
-‚îÇ   ‚îú‚îÄ‚îÄ HeapSort.java
-‚îÇ   ‚îú‚îÄ‚îÄ RouteNode.java
-‚îÇ   ‚îî‚îÄ‚îÄ TestData.java
-‚îú‚îÄ‚îÄ data/
-‚îÇ   ‚îî‚îÄ‚îÄ airport-routes.csv
-‚îú‚îÄ‚îÄ .gitignore
-‚îî‚îÄ‚îÄ README.md
+|-- src/
+|   |-- AirlineManagementSystem.java          # CLI entry point and menu
+|   |-- AirlineManager.java                   # Coordinates airports, flights, routes, and sorting
+|   |-- DSAGraph.java                         # Custom graph implementation
+|   |-- DSAHashEntry.java                     # Hash-table entry model
+|   |-- DSAHashTable.java                     # Custom hash table with linear probing
+|   |-- DSALinkedList.java                    # Custom linked list
+|   |-- DSqQueue.java                         # Queue used by route traversal
+|   |-- HeapSort.java                         # Route ranking/sorting implementation
+|   |-- RouteNode.java                        # Route result model
+|   `-- TestData.java                         # Built-in review/test scenarios
+|-- data/
+|   `-- airport-routes.csv                    # Sample route data
+|-- .gitignore
+`-- README.md
 ```
 
 ## Getting Started
